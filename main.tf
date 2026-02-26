@@ -490,7 +490,6 @@ resource "aws_lb_listener_rule" "this" {
   lifecycle {
     ignore_changes = [
       action[0].target_group_arn,
-      condition,
       priority,
     ]
   }
